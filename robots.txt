@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /repAutoMonra/
+
+Sitemap: https://mgnsoftware.github.io/repAutoMonra/sitemap.xml
